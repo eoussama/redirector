@@ -104,6 +104,27 @@
         "url": "https://github.com/nakamaorg/circus"
       }
     },
+    "clave": {
+      "url": "https://ouss.es/p/projects/clave/",
+      "source": {
+        "url": "https://github.com/eoussama/clave"
+      },
+      "trailer": {
+        "url": "https://youtu.be/L8-oB8Kwr1s"
+      },
+      "support": {
+        "url": "https://github.com/eoussama/clave/issues"
+      },
+      "chrome": {
+        "url": "https://github.com/eoussama/clave/releases"
+      },
+      "firefox": {
+        "url": "https://github.com/eoussama/clave/releases"
+      },
+      "edge": {
+        "url": "https://github.com/eoussama/clave/releases"
+      }
+    },
     "core": {
       "url": "https://ouss.es/p/projects/core/",
       "source": {
