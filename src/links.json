@@ -113,6 +113,9 @@
     },
     "clave": {
       "url": "https://ouss.es/p/projects/clave/",
+      "live": {
+        "url": "https://clave.ouss.es/"
+      },
       "source": {
         "url": "https://github.com/eoussama/clave"
       },
