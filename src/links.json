@@ -87,9 +87,13 @@
     }
   },
   "(projects)": {
-    "anusic-api": {
+    "anusic": {
+      "url": "https://ouss.es/p/projects/anusic/",
+      "live": {
+        "url": "https://anusic.ouss.es/"
+      },
       "source": {
-        "url": "https://github.com/eoussama/anusic-api"
+        "url": "https://github.com/eoussama/anusic"
       }
     },
     "asis": {

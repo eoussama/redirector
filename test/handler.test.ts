@@ -17,7 +17,7 @@ const links = validateLinks({
       source: { url: "https://github.com/eoussama/core" },
       npm: { url: "https://www.npmjs.com/package/@eoussama/core" },
     },
-    "anusic-api": { source: { url: "https://github.com/eoussama/anusic-api" } },
+    "anusic": { source: { url: "https://github.com/eoussama/anusic" } },
     "nitfree": { url: "https://ouss.es/p/projects/nitfree/", live: { url: "https://nitfree.ouss.es/" } },
   },
   "home": { url: "https://example.com/", permanent: true },
@@ -112,8 +112,8 @@ describe("handle", () => {
   });
 
   it("has no link where a key only holds others", () => {
-    expect(location("/anusic-api")).toBe("https://ouss.es/404?from=%2Fanusic-api");
-    expect(location("/anusic-api/source")).toBe("https://github.com/eoussama/anusic-api");
+    expect(location("/anusic")).toBe("https://ouss.es/404?from=%2Fanusic");
+    expect(location("/anusic/source")).toBe("https://github.com/eoussama/anusic");
   });
 
   it("tags ouss.es targets, with the full path as the campaign", () => {

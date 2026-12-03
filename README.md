@@ -67,15 +67,15 @@ Links to ouss.es (and its subdomains) get UTM tags, so the portfolio's analytics
       "dribbble": { "url": "https://dribbble.com/shots/27890164-DX-Logo" },
       "npm": { "url": "https://www.npmjs.com/package/@eoussama/dx" }
     },
-    "anusic-api": {
-      "source": { "url": "https://github.com/eoussama/anusic-api" }
+    "anusic": {
+      "source": { "url": "https://github.com/eoussama/anusic" }
     }
   },
   "mail": { "mailto": "hi@ouss.es", "subject": "Hi Oussama" }
 }
 ```
 
-That gives `to.ouss.es/cv`, `/talk`, `/github`, `/dribbble`, `/dx`, `/dx/source`, `/dx/dribbble`, `/dx/npm`, `/anusic-api/source` and `/mail`. `/anusic-api` alone has no link, so it goes to the 404 page. A whole short path can be at most 32 characters (it keeps QR codes small and reliable), and the same path can't be defined twice, even through different groups. Only the paths written in the file exist: `to.ouss.es/dx/anything-else` goes to the 404 page.
+That gives `to.ouss.es/cv`, `/talk`, `/github`, `/dribbble`, `/dx`, `/dx/source`, `/dx/dribbble`, `/dx/npm`, `/anusic/source` and `/mail`. `/anusic` alone has no link, so it goes to the 404 page. A whole short path can be at most 32 characters (it keeps QR codes small and reliable), and the same path can't be defined twice, even through different groups. Only the paths written in the file exist: `to.ouss.es/dx/anything-else` goes to the 404 page.
 
 | Field | Kind | Description |
 | --- | --- | --- |
