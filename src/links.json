@@ -94,6 +94,9 @@
       },
       "source": {
         "url": "https://github.com/eoussama/anusic"
+      },
+      "docker": {
+        "url": "https://hub.docker.com/r/eoussama/anusic-api"
       }
     },
     "asis": {
