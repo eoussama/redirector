@@ -397,6 +397,14 @@
         "url": "https://github.com/openmultiplayer/wiki"
       }
     },
+    "ouss": {
+      "source": {
+        "url": "https://github.com/eoussama/ouss"
+      },
+      "npm": {
+        "url": "https://www.npmjs.com/package/ouss"
+      }
+    },
     "patho-draft": {
       "url": "https://ouss.es/p/projects/patho-draft/"
     },
