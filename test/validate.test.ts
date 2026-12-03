@@ -76,7 +76,7 @@ describe("validateLinks", () => {
   });
 
   it("lets a key without a url only hold links, so its own path doesn't exist", () => {
-    expect(Object.keys(validateLinks({ "anusic": { source: { url: "https://github.com/eoussama/anusic" } } }))).toEqual(["anusic/source"]);
+    expect(Object.keys(validateLinks({ anusic: { source: { url: "https://github.com/eoussama/anusic" } } }))).toEqual(["anusic/source"]);
   });
 
   it("keeps groups out of the short path, at any depth", () => {

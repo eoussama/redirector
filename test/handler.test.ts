@@ -12,13 +12,13 @@ const links = validateLinks({
   "(dev)": { github: { url: "https://github.com/eoussama" } },
   "(design)": { dribbble: { url: "https://dribbble.com/EOussama" } },
   "(projects)": {
-    "core": {
+    core: {
       url: "https://ouss.es/p/projects/core/",
       source: { url: "https://github.com/eoussama/core" },
       npm: { url: "https://www.npmjs.com/package/@eoussama/core" },
     },
-    "anusic": { source: { url: "https://github.com/eoussama/anusic" } },
-    "nitfree": { url: "https://ouss.es/p/projects/nitfree/", live: { url: "https://nitfree.ouss.es/" } },
+    anusic: { source: { url: "https://github.com/eoussama/anusic" } },
+    nitfree: { url: "https://ouss.es/p/projects/nitfree/", live: { url: "https://nitfree.ouss.es/" } },
   },
   "home": { url: "https://example.com/", permanent: true },
   "mail": { mailto: "hi@ouss.es", subject: "Hi Oussama" },
