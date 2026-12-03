@@ -99,9 +99,6 @@
         "url": "https://hub.docker.com/r/eoussama/anusic-api"
       }
     },
-    "asis": {
-      "url": "https://ouss.es/p/projects/asis/"
-    },
     "circus": {
       "url": "https://ouss.es/p/projects/circus/",
       "live": {
