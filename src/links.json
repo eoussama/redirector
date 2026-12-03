@@ -123,10 +123,10 @@
         "url": "https://github.com/eoussama/clave/releases"
       },
       "firefox": {
-        "url": "https://github.com/eoussama/clave/releases"
+        "url": "https://addons.mozilla.org/en-US/firefox/addon/clave"
       },
       "edge": {
-        "url": "https://github.com/eoussama/clave/releases"
+        "url": "https://microsoftedge.microsoft.com/addons/detail/clave/koehocbnmgdengjpjmajjgoplnpogbpb"
       }
     },
     "core": {
