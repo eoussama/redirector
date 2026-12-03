@@ -483,6 +483,12 @@
         "url": "https://github.com/eoussama/publi-pro-max"
       }
     },
+    "redirector": {
+      "url": "https://ouss.es/p/projects/redirector/",
+      "source": {
+        "url": "https://github.com/eoussama/redirector"
+      }
+    },
     "samadisa": {
       "url": "https://ouss.es/p/projects/samadisa/",
       "live": {
