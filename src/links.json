@@ -564,13 +564,13 @@
         "url": "https://github.com/eoussama/tabtime/issues"
       },
       "chrome": {
-        "url": "https://github.com/eoussama/tabtime/latest"
+        "url": "https://chromewebstore.google.com/detail/ijfeiocaicaikjdcmkaecbcddnhoheab"
       },
       "firefox": {
-        "url": "https://github.com/eoussama/tabtime/latest"
+        "url": "https://addons.mozilla.org/en-US/firefox/addon/tab_time/"
       },
       "edge": {
-        "url": "https://github.com/eoussama/tabtime/latest"
+        "url": "https://microsoftedge.microsoft.com/addons/detail/mbnpomddpmpbhclmjpgjjjbgbehoplgb"
       }
     },
     "temmejs": {
