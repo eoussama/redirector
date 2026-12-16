@@ -549,6 +549,30 @@
         "url": "https://microsoftedge.microsoft.com/addons/detail/emfcnmeffkcecapmhineennjhkljglba"
       }
     },
+    "tabtime": {
+      "url": "https://ouss.es/p/projects/tabtime/",
+      "live": {
+        "url": "https://tabtime.ouss.es/"
+      },
+      "source": {
+        "url": "https://github.com/eoussama/tabtime"
+      },
+      "trailer": {
+        "url": "https://youtu.be/N_UM1Z9FsPU"
+      },
+      "support": {
+        "url": "https://github.com/eoussama/tabtime/issues"
+      },
+      "chrome": {
+        "url": "https://github.com/eoussama/tabtime/latest"
+      },
+      "firefox": {
+        "url": "https://github.com/eoussama/tabtime/latest"
+      },
+      "edge": {
+        "url": "https://github.com/eoussama/tabtime/latest"
+      }
+    },
     "temmejs": {
       "url": "https://ouss.es/p/projects/temmejs/",
       "live": {
