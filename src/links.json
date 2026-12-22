@@ -486,6 +486,15 @@
         "url": "https://github.com/eoussama/redirector"
       }
     },
+    "rotline": {
+      "url": "https://ouss.es/p/projects/rotline/",
+      "live": {
+        "url": "https://rotline.ouss.es/"
+      },
+      "source": {
+        "url": "https://github.com/eoussama/rotline"
+      }
+    },
     "samadisa": {
       "url": "https://ouss.es/p/projects/samadisa/",
       "live": {
