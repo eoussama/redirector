@@ -225,6 +225,51 @@
         "url": "https://npmx.dev/package/eo-typewriterjs"
       }
     },
+    "eomponents": {
+      "url": "https://ouss.es/p/projects/eomponents/",
+      "live": {
+        "url": "https://eomponents.ouss.es/"
+      },
+      "source": {
+        "url": "https://github.com/eoussama/eomponents"
+      },
+      "storybook": {
+        "url": "https://eomponents.ouss.es/storybook/"
+      },
+      "npm": {
+        "url": "https://www.npmjs.com/package/@eoussama/eomponents",
+        "angular": {
+          "url": "https://www.npmjs.com/package/@eoussama/eomponents-angular"
+        },
+        "react": {
+          "url": "https://www.npmjs.com/package/@eoussama/eomponents-react"
+        },
+        "svelte": {
+          "url": "https://www.npmjs.com/package/@eoussama/eomponents-svelte"
+        },
+        "vue": {
+          "url": "https://www.npmjs.com/package/@eoussama/eomponents-vue"
+        }
+      },
+      "npmx": {
+        "url": "https://npmx.dev/package/@eoussama/eomponents",
+        "angular": {
+          "url": "https://npmx.dev/package/@eoussama/eomponents-angular"
+        },
+        "react": {
+          "url": "https://npmx.dev/package/@eoussama/eomponents-react"
+        },
+        "svelte": {
+          "url": "https://npmx.dev/package/@eoussama/eomponents-svelte"
+        },
+        "vue": {
+          "url": "https://npmx.dev/package/@eoussama/eomponents-vue"
+        }
+      },
+      "nuget": {
+        "url": "https://www.nuget.org/packages/EOmponents.Blazor"
+      }
+    },
     "farm-planet": {
       "url": "https://ouss.es/p/projects/farm-planet/",
       "live": {
