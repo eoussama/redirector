@@ -97,6 +97,9 @@
       },
       "docs": {
         "url": "https://2ndpillar.ouss.es/docs/"
+      },
+      "ghcr": {
+        "url": "https://ghcr.io/eoussama/2ndpillar"
       }
     },
     "anusic": {
