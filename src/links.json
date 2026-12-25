@@ -87,6 +87,21 @@
     }
   },
   "(projects)": {
+    "2ndpillar": {
+      "url": "https://ouss.es/p/projects/2ndpillar/",
+      "live": {
+        "url": "https://2ndpillar.ouss.es/"
+      },
+      "source": {
+        "url": "https://github.com/eoussama/2ndPillar"
+      },
+      "docs": {
+        "url": "https://2ndpillar.ouss.es/docs/"
+      },
+      "ghcr": {
+        "url": "https://ghcr.io/eoussama/2ndpillar"
+      }
+    },
     "anusic": {
       "url": "https://ouss.es/p/projects/anusic/",
       "live": {
