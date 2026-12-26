@@ -567,6 +567,21 @@
         "url": "https://github.com/eoussama/samp-front"
       }
     },
+    "samrr": {
+      "url": "https://ouss.es/p/projects/samrr/",
+      "live": {
+        "url": "https://samrr.ouss.es/"
+      },
+      "source": {
+        "url": "https://github.com/eoussama/samrr"
+      },
+      "support": {
+        "url": "https://github.com/eoussama/samrr/issues"
+      },
+      "download": {
+        "url": "https://github.com/eoussama/samrr/releases/latest"
+      }
+    },
     "sewnique": {
       "url": "https://ouss.es/p/projects/sewnique/",
       "live": {
