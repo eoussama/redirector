@@ -114,6 +114,12 @@
         "url": "https://hub.docker.com/r/eoussama/anusic-api"
       }
     },
+    "carnival": {
+      "url": "https://ouss.es/p/projects/carnival/",
+      "live": {
+        "url": "https://nakama.ouss.es/"
+      }
+    },
     "circus": {
       "url": "https://ouss.es/p/projects/circus/",
       "live": {
@@ -364,6 +370,12 @@
       },
       "edge": {
         "url": "https://microsoftedge.microsoft.com/addons/detail/kol-patreon-tracker/hokjilgdbpbfpeojgofpofdhnefloblo"
+      }
+    },
+    "lakama-l-hunt": {
+      "url": "https://ouss.es/p/projects/lakama-l-hunt/",
+      "live": {
+        "url": "https://eoussama.itch.io/lakama-l-hunt"
       }
     },
     "langkama": {
